@@ -1,0 +1,572 @@
+/* color HEX */
+:root {
+    --barn-red: #780000ff;
+    --fire-brick: #c1121fff;
+    --seashell: #eee2dfff;
+    --barn-red-light: rgba(120, 0, 0, 0.3);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe Print', 'Bradley Hand', Chilanka, TSCu_Comic, casual, cursive;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background-color: var(--seashell);
+    border-bottom: 1rem solid black;
+
+}
+header {
+    width: 100%;
+    background-color: var(--barn-red);
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+    position: sticky;
+    top: 0;
+    border-bottom: 1rem solid black;
+    z-index: 3;
+
+}
+
+header > nav {
+    margin: auto;
+    max-width: 50rem;
+    display: flex;
+    justify-content: space-between;
+}
+nav > button {
+    font-size: 2.5rem;
+    border: unset;
+    background-color: transparent;
+    cursor: pointer;
+    color: white;
+
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    margin-top: .2rem;
+    min-height: 82vh;
+}
+.modal-container {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.4);
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+}
+
+.hero {
+    background-image: url(./images/hero-bg-desktop.jpg);
+    max-width: 140rem;
+    max-height: 70rem;
+    width: 100%;
+    object-fit: contain;
+    background-position: 60% 0%;
+    color: var(--seashell);
+    padding:  25rem 5rem;
+    margin: auto;
+}
+
+.hero > h1 {
+    font-size: 6rem;
+    font-weight: 800;
+}
+
+.hero > p {
+    font-size: 1.6rem;
+    width: 65ch;
+    line-height: 3rem;
+    font-weight: 600;
+    color: white;
+}
+.hero > button {
+    padding: 1.6rem 3.2rem;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-top: 1.5rem;
+    background-color: black;
+    color: white;
+    border: .3rem solid white;
+    font-size: 1.6rem;
+}
+.hero > button:hover {
+    background-color: white;
+    color: black;
+    border: .3rem solid white;
+}
+.socialEvent button:hover , .menu-container  button:hover {
+    background-color: var(--fire-brick);
+    color: white;
+    border: .3rem solid white;
+} 
+.socialEvent button, .menu-container  button {
+    padding: 1.6rem 3.2rem;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-top: 1.5rem;
+    background-color: var(--seashell);
+    color: var(--fire-brick);
+    border: .3rem solid var(--fire-brick);
+    font-size: 1.6rem;
+    width: max-content;
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+.container div > p {
+    font-size: 2rem;
+    width: 28ch;
+}
+
+.container h2 {
+    font-size: 4rem;
+}
+.socialEvent, .menu-container {
+    max-width: 90rem;
+    margin: auto;
+    gap: 3rem;
+}
+.socialEvent > div:first-of-type {
+    width: 45rem;
+    height: 50rem;
+    background-image: url(./images/social-events-desktop.jpg);
+    background-size: cover;
+
+}
+
+.menu-container > div:last-of-type {
+    width: 45rem;
+    height: 50rem;
+    border: 1px solid var(--fire-brick);
+    background-image: url(./images/menu);
+    background-size: cover;
+    background-position: 60% 50%;
+    object-fit: contain;
+}
+
+footer {
+    height: 10rem;
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    font-size: 1.6rem;
+    margin-top: 5rem;
+    background-color: var(--barn-red);
+    color: white;
+
+}
+
+.text-Div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+footer > .address, footer > .open-times {
+    text-transform: uppercase;
+}
+
+footer > .made-by, footer > .address, footer > .open-times {
+    margin: auto;
+}
+
+/* menu page styles */
+
+.item-image {
+    width: 25rem;
+    height: 25rem;
+    border-radius: 1rem;
+}
+.item-image:hover {
+    border: .2rem solid var(--fire-brick);
+}
+.menuList {
+    display: flex;
+    max-width: 80rem;
+    gap: 2rem;
+    flex-wrap: wrap;
+    grid-column: 1 / 2;
+    justify-content: center;
+    align-items: center;
+}
+.menuList::after {
+    content: "";
+    width: 25rem;
+}
+.itemBox > h3 {
+    font-weight: 300;
+    color: grey;
+    margin-top: 3rem;
+}
+
+.itemBox {
+    position: relative;
+}
+.add-to-cart {
+    width: 15rem;
+    height: 4rem;
+    position: absolute;
+    top: 23rem;
+    left: 5rem;
+}
+
+.add-to-cart > p, img, button {
+    cursor: pointer;
+}
+
+.itemBox > h2 {
+    margin-top: .5rem;
+}
+.add-to-cart > button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6rem;
+    width: 100%;
+    height: 100%;
+    border-radius: 3rem;
+    border: .1rem solid grey;
+}
+.menupage {
+    max-width: 110rem;
+    width: 100%;
+    min-height: 100rem;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 4fr 1.5fr;
+    gap: 0;
+    margin-top: 2rem;
+}
+
+.cart {
+    grid-column: 2 / 3;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0 2rem;
+    font-size: 1.4rem;
+    background-color: white;
+    height: fit-content;
+    border-radius: 3rem;
+}
+.cart-item-container {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+.cart-header {
+    margin-top: 2rem;
+}
+.cartItem {
+    display: flex;
+    flex-direction: column;
+    border-bottom: .1px solid var(--barn-red-light);
+    gap: .5rem;
+}
+.item-details {
+    display: flex;
+    gap: 1rem;
+    margin-top: .4rem;
+}
+
+.price-details {
+    display: flex;
+    justify-content: space-between;
+}
+.price-details > img {
+    height: 1.5rem;
+    width: 1.5rem;
+}
+.confirm-order-btn {
+    width: 22rem;
+    height: 4rem;
+    margin-bottom: 2rem;
+}
+.confirm-order-btn, .order-confirm-modal > button {
+    background-color: var(--fire-brick);
+    color: white;
+    border-radius: 2rem;
+    border-color: transparent;
+    margin-inline: auto;
+
+}
+.order-confirm-modal > button {
+    width: 40rem;
+    height: 4rem;
+}
+
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#total {
+ font-size: 3rem;
+ font-weight: 700;
+}
+.item-details {
+    margin-bottom: 1rem;
+}
+.cart-header, .item-count {
+    color:var(--fire-brick);
+}
+
+.cartItem > img,  .confirm-order-btn {
+    cursor: pointer;
+}
+.order-confirm-modal {
+    position: absolute;
+    width: 46rem;
+    height: fit-content;
+    margin: auto;
+    inset: 0;
+    background-color: white;
+    padding: 3rem;
+    border-radius: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap:3rem;
+    font-size: 1.4rem;
+}
+
+.active {
+    display: block;
+}
+
+.inactive {
+    display: none;
+}
+
+.active-tab {
+    display: flex;
+    flex-direction: column;
+}
+
+.cancel-btn {
+    width: 10rem;
+}
+
+.fade-in {
+    opacity: 0.1;
+}
+
+.reservation-form, .seat-reserve-confirmation {
+    flex-direction: column;
+    width: 40rem;
+    gap: 2rem;
+    font-size: 1.6rem;
+    height: 100rem;
+    margin: auto;
+}
+
+.reservation-form > input, .reservation-form > div > input, .reservation-form > button
+ {
+    margin-bottom: 1rem;
+    width: 40rem;
+    height: 3rem;
+}
+
+.reservation-form > div {
+    display: flex;
+    flex-direction: column;
+}
+ .seat-reserve-confirmation > *{
+    margin-inline: auto;
+}
+
+.seat-reserve-confirmation, .reservation-form{
+    margin-top: 10rem
+}
+.cancel-btn, .reservation-form > button {
+    background-color: var(--fire-brick);
+    color: white;
+    border: none;
+    border-radius: 3rem;
+    font-size: 1.6rem;
+    padding-top: .5rem;
+    padding-bottom: .5rem;
+}
+
+@media only screen and (max-width: 768px) {
+    body {
+        text-align: center;
+    }
+
+    nav > button {
+        font-size: 2rem;
+    }
+
+    .hero {
+        background-image: url(./images/hero-bg-tablet.jpg);
+        max-width: 140rem;
+        max-height: 120rem;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        
+    }
+
+    .hero > h1 {
+        margin-top: 10rem;
+        width: 7ch;
+    }
+
+    .container {
+        flex-wrap: wrap;
+    }
+
+    .menu-container {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .socialEvent, .text-Div {
+        flex-direction: column;
+        gap: 2rem;
+        align-items: center;
+    }
+    .socialEvent  div:first-of-type {
+        width: 50rem;
+        height: 30rem;
+        background-size: cover;
+        background-image: url(./images/social-events-tablet.jpg);
+    }
+
+    .order-confirm-modal {
+        width: 30rem;
+        gap: 1rem;
+        padding: 2rem;
+        font-size: 1.2rem;
+    }
+    .order-confirm-modal > button {
+        width: 15rem;
+    }
+
+    .menu-container  div:last-of-type {
+        width: 50rem;
+        height: 30rem;
+        background-image: url(./images/menu);
+        background-size: cover;
+        
+    }
+    .menupage {
+        grid-template-columns: 3fr 1fr;
+        margin-top: 2rem;
+    }
+
+    .menuList {
+        gap: 2rem 1rem;
+    }
+
+    .cart {
+        padding: 0 1rem;
+    }
+
+    .item-image {
+        width: 25rem;
+        height: 25rem;
+    }
+
+    .reservation-form {
+        margin-top: 2rem;
+    }
+
+    .reservation-form > div > label {
+        text-align: start;
+    }
+}
+
+@media only screen and (max-width: 425px) {
+    .hero > p {
+        width: 35ch;
+        font-size: 1.2rem;
+
+    }
+    .hero {
+        max-height: 50rem;
+        padding: 15rem 3rem;
+        background-position: 60% 30%;
+        background-image: url(./images/hero-bg-mobile.jpg);
+    }
+    .hero > h1 {
+        font-size: 4rem;
+        margin-top: 1rem;
+        width: 7ch;
+    }
+
+    .hero > p {
+        width: 50ch;
+    }
+    nav > button {
+        font-size: 1.6rem;
+        
+    }
+
+    .container h2 {
+    font-size: 3rem;
+    }
+
+    .container div > p {
+        font-size: 1.5rem;
+        width: fit-content;
+    }
+
+    header > nav {
+        justify-content: space-around;
+    }
+    .made-by >  h1 {
+        font-size: 1.6rem;
+    }
+
+    .menu-container  div:last-of-type {
+        width: 96%;
+
+    }
+
+    .socialEvent  div:first-of-type {
+        width: 98%;
+
+    }
+    
+    .address, .open-times {
+        font-size: .8rem;
+    }
+
+    .menupage {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .menuList {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .cart {
+        max-width: 30rem;
+    }
+
+    .reservation-form, .seat-reserve-confirmation {
+        width: 30rem;
+    }
+    .reservation-form > input, .reservation-form > div > input, .reservation-form > button {
+      width: 30rem;  
+    }
+}
